@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: intern-demo
+  namespace: ci-cd-lab
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: intern-demo
+
+  template:
+    metadata:
+      labels:
+        app: intern-demo
+
+    spec:
+      containers:
+        - name: intern-demo
+          image: YOUR_DOCKERHUB_USERNAME/intern-demo:latest
+          ports:
+            - containerPort: 5000
