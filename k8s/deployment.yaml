@@ -20,6 +20,6 @@ spec:
     spec:
       containers:
         - name: intern-demo
-          image: YOUR_DOCKERHUB_USERNAME/intern-demo:latest
+          image: dhritimanuel/intern-demo:latest
           ports:
             - containerPort: 5000
